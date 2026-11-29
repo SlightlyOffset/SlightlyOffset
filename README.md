@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"I swear this made complete sense at 2:47 AM."*
+> *"The test suite passes because I haven't written the tests yet."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
