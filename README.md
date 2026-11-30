@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"The test suite passes because I haven't written the tests yet."*
+> *"Temporarily permanent workaround — will revisit in 2034."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
