@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"I swear this made complete sense at 2:47 AM."*
+> *"My code isn't messy, it's job-security-oriented programming."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
