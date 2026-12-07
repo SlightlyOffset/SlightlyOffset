@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"I swear this made complete sense at 2:47 AM."*
+> *"If it looks stupid and it runs, don't touch it until after the deadline."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
