@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"If it looks stupid and it runs, don't touch it until after the deadline."*
+> *"I refactored it for readability; now nobody can read it, including me."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
