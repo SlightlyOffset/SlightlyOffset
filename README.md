@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"I refactored it for readability; now nobody can read it, including me."*
+> *"Off by one? That's literally my brand."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
