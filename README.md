@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"Off by one? That's literally my brand."*
+> *"That's not a bug, it's an undocumented alignment feature."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
