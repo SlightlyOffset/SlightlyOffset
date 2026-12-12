@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"That's not a bug, it's an undocumented alignment feature."*
+> *"I'm not lazy, I'm busy converting oxygen into carbon dioxide."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
