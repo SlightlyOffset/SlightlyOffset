@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"I'm not lazy, I'm busy converting oxygen into carbon dioxide."*
+> *"Everything is fine; the stack trace is just expressing itself."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
