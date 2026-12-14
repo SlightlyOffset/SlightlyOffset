@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"Everything is fine; the stack trace is just expressing itself."*
+> *"It wasn't me! My cat sat on my keyboard!"*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
