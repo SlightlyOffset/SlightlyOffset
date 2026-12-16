@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"I didn't break production; I discovered a previously unknown edge case."*
+> *"It compiled with zero errors if you ignore the 47 warnings."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
