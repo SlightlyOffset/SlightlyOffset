@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"It compiled with zero errors if you ignore the 47 warnings."*
+> *"Memory leak? No, the RAM is just holding onto fond memories."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
