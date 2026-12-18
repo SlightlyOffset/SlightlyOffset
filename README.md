@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"Memory leak? No, the RAM is just holding onto fond memories."*
+> *"Clearly, I'm not lazy. I'm actively doing nothing."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
