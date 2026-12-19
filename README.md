@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"Clearly, I'm not lazy. I'm actively doing nothing."*
+> *"I refactored it for readability; now nobody can read it, including me."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
