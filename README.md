@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"I refactored it for readability; now nobody can read it, including me."*
+> *"I fixed the bug by removing the feature that was experiencing it."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
