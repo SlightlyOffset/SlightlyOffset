@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"I fixed the bug by removing the feature that was experiencing it."*
+> *"Currently exercising time management (actively procrastinating)."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
