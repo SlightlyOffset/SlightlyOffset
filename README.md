@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"It worked on my machine before I touched one completely unrelated line."*
+> *"It wasn't me! My cat sat on my keyboard!"*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
