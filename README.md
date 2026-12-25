@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"The test suite passes because I haven't written the tests yet."*
+> *"The documentation is in my head and my head is currently empty."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
