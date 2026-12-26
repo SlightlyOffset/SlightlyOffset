@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"The documentation is in my head and my head is currently empty."*
+> *"If it looks stupid and it runs, don't touch it until after the deadline."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
