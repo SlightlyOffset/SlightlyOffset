@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"If it looks stupid and it runs, don't touch it until after the deadline."*
+> *"That commit message says 'minor fix' because I blacked out while writing it."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
