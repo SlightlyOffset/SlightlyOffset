@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"That commit message says 'minor fix' because I blacked out while writing it."*
+> *"Off by one? That's literally my brand."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
