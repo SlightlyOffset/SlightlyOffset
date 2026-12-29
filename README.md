@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"Off by one? That's literally my brand."*
+> *"Memory leak? No, the RAM is just holding onto fond memories."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
