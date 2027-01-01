@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"Currently debugging a problem I created while fixing another problem."*
+> *"Hyprland config broke again; productivity postponed until further notice."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
