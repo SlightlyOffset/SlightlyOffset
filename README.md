@@ -17,7 +17,7 @@
 
 > **Today's Official Engineering Excuse:**
 > <!-- EXCUSE_OF_THE_DAY:START -->
-> *"Hyprland config broke again; productivity postponed until further notice."*
+> *"My code isn't messy, it's job-security-oriented programming."*
 > <!-- EXCUSE_OF_THE_DAY:END -->
 
 ---
